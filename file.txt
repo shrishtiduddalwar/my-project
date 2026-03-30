@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 New change
 New change
+=======
+Hello Git
+Update file
+>>>>>>> b4b34feaacc3c6b1a5b7c0476d57b73401e82063
